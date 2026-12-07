@@ -1,0 +1,16 @@
+{
+  "name": "sample-beta",
+  "description": "Beta plugin (Copilot manifest format, mirrors hve-sdlc).",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["sample", "beta"],
+  "agents": [
+    "agents/beta/beta-reviewer.agent.md"
+  ],
+  "rules": [
+    "instructions/beta/beta-rules.instructions.md"
+  ],
+  "skills": [
+    "skills/beta/beta-check"
+  ]
+}

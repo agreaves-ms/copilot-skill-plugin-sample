@@ -1,0 +1,19 @@
+{
+  "name": "sample-core",
+  "description": "All sample plugins bundled together (mirrors hve-core root plugin).",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["sample", "all"],
+  "agents": [
+    ".github/plugins/alpha/agents/alpha/alpha-helper.agent.md",
+    ".github/plugins/beta/agents/beta/beta-reviewer.agent.md"
+  ],
+  "rules": [
+    ".github/plugins/alpha/instructions/alpha/alpha-style.instructions.md",
+    ".github/plugins/beta/instructions/beta/beta-rules.instructions.md"
+  ],
+  "skills": [
+    ".github/plugins/alpha/skills/alpha/alpha-greet",
+    ".github/plugins/beta/skills/beta/beta-check"
+  ]
+}

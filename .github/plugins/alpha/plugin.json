@@ -1,0 +1,16 @@
+{
+  "name": "sample-alpha",
+  "description": "Alpha plugin (Copilot manifest format, mirrors hve-base).",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["sample", "alpha"],
+  "agents": [
+    "agents/alpha/alpha-helper.agent.md"
+  ],
+  "rules": [
+    "instructions/alpha/alpha-style.instructions.md"
+  ],
+  "skills": [
+    "skills/alpha/alpha-greet"
+  ]
+}

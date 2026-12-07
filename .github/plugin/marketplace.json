@@ -1,0 +1,44 @@
+{
+  "name": "sample-marketplace",
+  "metadata": {
+    "description": "Sample multi-plugin marketplace mirroring hve-core layout",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "Sample Org"
+  },
+  "plugins": [
+    {
+      "name": "sample-core",
+      "source": ".",
+      "description": "All sample plugins bundled together (mirrors hve-core root plugin).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["sample", "all"]
+    },
+    {
+      "name": "sample-alpha",
+      "source": "./.github/plugins/alpha",
+      "description": "Alpha plugin (Copilot manifest format, mirrors hve-base).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["sample", "alpha"]
+    },
+    {
+      "name": "sample-beta",
+      "source": "./.github/plugins/beta",
+      "description": "Beta plugin (Copilot manifest format, mirrors hve-sdlc).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["sample", "beta"]
+    },
+    {
+      "name": "sample-gamma",
+      "source": "./.github/plugins/gamma",
+      "description": "Gamma plugin (Agent Plugins 1.0 schema format).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["sample", "gamma", "agent-plugins-v1"]
+    }
+  ]
+}
