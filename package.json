@@ -1,0 +1,20 @@
+{
+  "name": "copilot-skill-plugin-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-plugin Copilot skills/agents sample repo for testing local plugin installation workflows across VS Code, VS Code Agents App, GitHub Copilot App, and Copilot CLI.",
+  "scripts": {
+    "plugin:local": "node scripts/local-plugin.mjs",
+    "plugin:local:list": "node scripts/local-plugin.mjs list",
+    "plugin:local:link": "node scripts/local-plugin.mjs link",
+    "plugin:local:install": "node scripts/local-plugin.mjs install",
+    "plugin:local:uninstall": "node scripts/local-plugin.mjs uninstall",
+    "plugin:local:unlink": "node scripts/local-plugin.mjs unlink",
+    "plugin:local:verify": "node scripts/local-plugin.mjs verify",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
